@@ -24,8 +24,8 @@ impl Default for Config {
         Self {
             accurate_export: true,
             loop_selection: false,
-            window_width: 960,
-            window_height: 640,
+            window_width: 1028,
+            window_height: 768,
         }
     }
 }
@@ -62,10 +62,10 @@ pub fn load() -> Config {
 impl Config {
     fn sanitize(&mut self) {
         if self.window_width < 480 {
-            self.window_width = 960;
+            self.window_width = 1028;
         }
         if self.window_height < 320 {
-            self.window_height = 640;
+            self.window_height = 768;
         }
     }
 }
